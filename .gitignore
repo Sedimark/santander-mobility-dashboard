@@ -1,0 +1,13 @@
+node_modules
+.DS_Store
+.vscode/
+dist
+dist-ssr
+*.local
+package-lock.json
+server/__pycache__
+server/logs
+server/tests.py
+server/nohup.out
+server/output*
+server/rutas.json
