@@ -79,7 +79,23 @@ def process_stations_usage(date, days):
 # Bicycles (Vehicle) data processing
 def process_bikes_data(date, days):
     try:
+        
+        # --- Using the context broker ---
         result = CB.get_bicycles_temporal_status_and_location(date)
+        
+        # --- Using the connector ---
+        
+        # OPTIONAL previous requests
+        # Get counter_party_address and contract_agreement_id from the marketplace frontend or connector API
+        # management_url is your connector's - this should be known to you!
+        # transfer_id = start_transfer_sedimark_connector(management_url, counter_party_address, contract_agreement_id)
+        # public_url, token = get_token_from_sedimark_connector(management_url, transfer_id)
+        
+        # MANDATORY request
+        # Get parameters from the marketplace frontend, connector API or use previous requests
+        # result = CB.get_bicycles_from_sedimark_connector(public_url, token)
+        
+
 
         total_trips = 0
         total_time = 0
